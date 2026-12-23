@@ -5,6 +5,14 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Plus de 30 ans d'expérience en transformation d'entreprise et en conseil en management",
   "nl": "Meer dan 30 jaar ervaring in bedrijfstransformatie en managementadvies"
  },
+ "A helium wave packet scattering off CO₂, computed live in your browser (simplified 2D model).": {
+  "fr": "Un paquet d'ondes d'hélium diffusé par une molécule de CO₂, calculé en direct dans votre navigateur (modèle 2D simplifié).",
+  "nl": "Een heliumgolfpakket dat verstrooit aan CO₂, live berekend in uw browser (vereenvoudigd 2D-model)."
+ },
+ "A not-for-profit association uniting startups, large companies and research organizations to grow quantum technology in Europe.": {
+  "fr": "Une association à but non lucratif qui réunit startups, grandes entreprises et organismes de recherche pour développer les technologies quantiques en Europe.",
+  "nl": "Een vereniging zonder winstoogmerk die startups, grote bedrijven en onderzoeksorganisaties verenigt om kwantumtechnologie in Europa te laten groeien."
+ },
  "AI Agents for Chemical Design": {
   "fr": "Agents IA pour la conception chimique",
   "nl": "AI-agents voor chemisch ontwerp"
@@ -65,6 +73,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Un environnement assisté par l'IA pour concevoir des simulations en langage naturel ou sous forme d'organigramme, le moteur choisissant le matériel HPC ou quantique adapté à chaque étape.",
   "nl": "Een AI-ondersteunde omgeving om simulaties te ontwerpen in natuurlijke taal of als stroomdiagram, waarbij de engine per stap geschikte HPC- of kwantumhardware kiest."
  },
+ "An association of companies and organizations working to put quantum technology to use and to build the industry and supply chain behind it.": {
+  "fr": "Une association d'entreprises et d'organisations qui œuvrent à la mise en application des technologies quantiques et au développement de leur industrie et de leur chaîne d'approvisionnement.",
+  "nl": "Een vereniging van bedrijven en organisaties die kwantumtechnologie in de praktijk brengen en werken aan de industrie en toeleveringsketen erachter."
+ },
  "Applications of Quantum Algorithms for Molecular Simulations — invited colloquium, SRON Space Research Organisation Netherlands, Leiden, December 2026 (upcoming)": {
   "fr": "Applications of Quantum Algorithms for Molecular Simulations — colloque invité, SRON (Institut néerlandais de recherche spatiale), Leyde, décembre 2026 (à venir)",
   "nl": "Applications of Quantum Algorithms for Molecular Simulations — uitgenodigd colloquium, SRON (Ruimteonderzoek Nederland), Leiden, december 2026 (binnenkort)"
@@ -104,6 +116,10 @@ window.MOLKET_TRANSLATIONS = {
  "Choose your AI-assisted Environment": {
   "fr": "Choisissez votre environnement assisté par l'IA",
   "nl": "Kies uw AI-ondersteunde Omgeving"
+ },
+ "Click anywhere to launch another.": {
+  "fr": "Cliquez n'importe où pour en lancer un autre.",
+  "nl": "Klik ergens om er nog een te lanceren."
  },
  "Client": {
   "fr": "Client",
@@ -365,6 +381,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "MolKet exploite la puissance de l'intelligence quantique pour révolutionner les simulations en chimie et en physique. Nos agents IA, entraînés sur des dérivations Hamiltoniennes complexes, prédisent le comportement des systèmes complexes, accélérant considérablement la recherche et la découverte.",
   "nl": "MolKet benut de kracht van kwantum intelligentie om simulaties in chemie en fysica te revolutioneren. Onze AI-agenten, getraind op ingewikkelde Hamiltonian-afleidingen, voorspellen het gedrag van complexe systemen, waardoor onderzoek en ontdekking aanzienlijk worden versneld."
  },
+ "MolKet is a proud member of QuIC and QED-C": {
+  "fr": "MolKet est fière d'être membre de QuIC et de QED-C",
+  "nl": "MolKet is trots lid van QuIC en QED-C"
+ },
  "MolKet offers consulting and AI services for modeling quantum molecular solutions with cloud-based software on hybrid HPC and quantum computing platforms.": {
   "fr": "MolKet offre des services de conseil et d'IA pour la modélisation de solutions moléculaires quantiques avec des logiciels basés sur le cloud, sur des plateformes hybrides HPC et de calcul quantique.",
   "nl": "MolKet biedt consulting- en AI-diensten voor het modelleren van kwantum moleculaire oplossingen met cloudgebaseerde software op hybride HPC en kwantum computing platforms."
@@ -449,6 +469,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Partenaires",
   "nl": "Partners"
  },
+ "Pause animation": {
+  "fr": "Mettre l'animation en pause",
+  "nl": "Animatie pauzeren"
+ },
  "PhD Quantum Theoretical & Computational Chemistry": {
   "fr": "Doctorat en Chimie Quantique Théorique & Computationnelle",
   "nl": "PhD Kwantum Theoretische & Computationele Chemie"
@@ -468,6 +492,10 @@ window.MOLKET_TRANSLATIONS = {
  "Platform": {
   "fr": "Plateforme",
   "nl": "Platform"
+ },
+ "Play animation": {
+  "fr": "Lancer l'animation",
+  "nl": "Animatie afspelen"
  },
  "Principal consultant with 30+ years experience in major management consulting firms": {
   "fr": "Consultant principal avec plus de 30 ans d'expérience dans de grandes firmes de conseil en management",
@@ -713,8 +741,8 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Vous pouvez choisir un environnement de type JupyterHub ou MolKet Studio. Utilisez le moteur de MolKet sur votre ordinateur avec Visual Studio ou programmez en ligne via le web.",
   "nl": "U kunt kiezen voor een JupyterHub-achtige omgeving of MolKet Studio. Gebruik MolKet's engine op uw computer in Visual Studio of programmeer het online op het web."
  },
- "© 2025 MolKet SAS. All rights reserved.": {
-  "fr": "© 2025 MolKet SAS. Tous droits réservés.",
-  "nl": "© 2025 MolKet SAS. Alle rechten voorbehouden."
+ "© 2026 MolKet SAS. All rights reserved.": {
+  "fr": "© 2026 MolKet SAS. Tous droits réservés.",
+  "nl": "© 2026 MolKet SAS. Alle rechten voorbehouden."
  }
 };
