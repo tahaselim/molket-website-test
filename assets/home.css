@@ -40,6 +40,9 @@
 /* Shared section furniture */
 .sec-head { margin-bottom: 2.75rem; max-width: 44rem; }
 .sec-head h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.1; margin-bottom: .75rem; }
+#how-it-works .sec-link { color: #c3d2e3; }
+#how-it-works .sec-link a { color: #7fc0f0; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+#how-it-works .sec-link a:hover { color: #fff; }
 .sec-head-sub { margin: 4.5rem 0 1.75rem; }
 .sec-head-sub h2, .sec-head-sub h3 { font-size: 1.6rem; color: var(--ink); margin: 0; }
 .home #about { background: #fff; }

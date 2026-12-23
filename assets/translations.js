@@ -13,6 +13,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Une association à but non lucratif qui réunit startups, grandes entreprises et organismes de recherche pour développer les technologies quantiques en Europe.",
   "nl": "Een vereniging zonder winstoogmerk die startups, grote bedrijven en onderzoeksorganisaties verenigt om kwantumtechnologie in Europa te laten groeien."
  },
+ "A short trial calculation sets the cost before the full run.": {
+  "fr": "Un bref calcul d'essai fixe le coût avant l'exécution complète.",
+  "nl": "Een korte proefberekening bepaalt de kosten vóór de volledige run."
+ },
  "AI Agents for Chemical Design": {
   "fr": "Agents IA pour la conception chimique",
   "nl": "AI-agents voor chemisch ontwerp"
@@ -93,6 +97,14 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Licence en physique/mathématiques, Université américaine du Caire",
   "nl": "BSc in natuurkunde/wiskunde, American University in Cairo"
  },
+ "Basis set: electronic, vibrational and rotational": {
+  "fr": "Base : électronique, vibrationnelle et rotationnelle",
+  "nl": "Basisset: elektronisch, vibrationeel en rotationeel"
+ },
+ "Build it by hand": {
+  "fr": "Construire à la main",
+  "nl": "Zelf bouwen"
+ },
  "CO₂ as a quantum molecular sensor at the APS March Meeting 2024": {
   "fr": "Le CO₂ comme capteur moléculaire quantique à l'APS March Meeting 2024",
   "nl": "CO₂ als kwantum moleculaire sensor op de APS March Meeting 2024"
@@ -136,6 +148,14 @@ window.MOLKET_TRANSLATIONS = {
  "Co-speaker lightning talk Simulating quantum molecular dynamics with Julia at JuliaCon 2024": {
   "fr": "Co-conférencier lightning talk Simulating quantum molecular dynamics with Julia à JuliaCon 2024",
   "nl": "Co-spreker lightning talk Simulating quantum molecular dynamics with Julia op JuliaCon 2024"
+ },
+ "Collect the data and results": {
+  "fr": "Collecter les données et les résultats",
+  "nl": "Verzamel de gegevens en resultaten"
+ },
+ "Confirm the structure": {
+  "fr": "Confirmer la structure",
+  "nl": "Bevestig de structuur"
  },
  "Congratulations to Alain Chancé on his appointment as Vice-Chair of the IEEE P1947 working group, and thank you for his ongoing contributions to the project. This is a significant recognition of Alain's expertise and dedication to advancing quantum computing standards.": {
   "fr": "Félicitations à Alain Chancé pour sa nomination au poste de vice-président du groupe de travail IEEE P1947, et merci pour ses contributions continues au projet. C'est une reconnaissance importante de l'expertise d'Alain et de son engagement pour faire progresser les normes de l'informatique quantique.",
@@ -185,6 +205,14 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Découvrez comment MolKet révolutionne l'informatique quantique",
   "nl": "Ontdek hoe MolKet kwantum computing revolutioneert"
  },
+ "Display the Hamiltonian": {
+  "fr": "Afficher le Hamiltonien",
+  "nl": "Toon de Hamiltoniaan"
+ },
+ "Display the full results": {
+  "fr": "Afficher les résultats complets",
+  "nl": "Toon de volledige resultaten"
+ },
  "Dr. Taha Selim and Alain Chancé joined the QED-C panel on use cases at the intersection of quantum computing and AI.": {
   "fr": "Dr Taha Selim et Alain Chancé ont participé à la table ronde du QED-C consacrée aux cas d'usage à l'intersection de l'informatique quantique et de l'IA.",
   "nl": "Dr. Taha Selim en Alain Chancé namen deel aan het QED-C panel over toepassingen op het snijvlak van quantum computing en AI."
@@ -205,9 +233,17 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Écrivez-nous",
   "nl": "Mail Ons"
  },
+ "Estimate the computational cost": {
+  "fr": "Estimer le coût de calcul",
+  "nl": "Schat de rekenkosten"
+ },
  "Event": {
   "fr": "Événement",
   "nl": "Evenement"
+ },
+ "Every project runs through the same four stages.": {
+  "fr": "Chaque projet suit les quatre mêmes étapes.",
+  "nl": "Elk project doorloopt dezelfde vier stappen."
  },
  "Expert guidance and education to help your team master quantum computing technologies and applications.": {
   "fr": "Conseils d'experts et formation pour aider votre équipe à maîtriser les technologies et applications de l'informatique quantique.",
@@ -249,6 +285,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Fondateur d'iQafé — éducation et adoption de l'IA quantique",
   "nl": "Oprichter van iQafé — onderwijs in en adoptie van quantum-AI"
  },
+ "Geometry optimization": {
+  "fr": "Optimisation de la géométrie",
+  "nl": "Geometrie-optimalisatie"
+ },
  "Get in touch with our team": {
   "fr": "Prenez contact avec notre équipe",
   "nl": "Neem contact op met ons team"
@@ -260,6 +300,14 @@ window.MOLKET_TRANSLATIONS = {
  "Global Innovation & Entrepreneurship (GIE) and MENA Robotics": {
   "fr": "Global Innovation & Entrepreneurship (GIE) et MENA Robotics",
   "nl": "Global Innovation & Entrepreneurship (GIE) en MENA Robotics"
+ },
+ "Group the results and data": {
+  "fr": "Regrouper les résultats et les données",
+  "nl": "Groepeer de resultaten en gegevens"
+ },
+ "Hamiltonian": {
+  "fr": "Hamiltonien",
+  "nl": "Hamiltoniaan"
  },
  "Highly engineered, standard process for quantum chemistry simulations": {
   "fr": "Processus standard et hautement optimisé pour les simulations de chimie quantique",
@@ -276,6 +324,14 @@ window.MOLKET_TRANSLATIONS = {
  "How It Works": {
   "fr": "Comment Ça Marche",
   "nl": "Hoe het werkt"
+ },
+ "How a MolKet simulation runs: from a molecular structure to results on hybrid quantum and HPC hardware, in four stages.": {
+  "fr": "Comment se déroule une simulation MolKet : d'une structure moléculaire aux résultats sur du matériel hybride quantique et HPC, en quatre étapes.",
+  "nl": "Hoe een MolKet-simulatie verloopt: van een moleculaire structuur tot resultaten op hybride quantum- en HPC-hardware, in vier stappen."
+ },
+ "Hybrid optimizer": {
+  "fr": "Optimiseur hybride",
+  "nl": "Hybride optimalisator"
  },
  "IEEE Senior Member": {
   "fr": "Membre Senior IEEE",
@@ -345,6 +401,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Membre fondateur MVP,",
   "nl": "MVP-oprichtend lid,"
  },
+ "Manual input": {
+  "fr": "Saisie manuelle",
+  "nl": "Handmatige invoer"
+ },
  "March 2024": {
   "fr": "mars 2024",
   "nl": "maart 2024"
@@ -396,6 +456,18 @@ window.MOLKET_TRANSLATIONS = {
  "MolKet's AI engine will assist in selecting the algorithms and computing platforms": {
   "fr": "Le moteur IA de MolKet vous aidera à choisir les algorithmes et les plateformes de calcul",
   "nl": "MolKet's AI-engine assisteert bij het selecteren van de algoritmen en computerplatforms"
+ },
+ "Molecular Design Workflow": {
+  "fr": "Flux de conception moléculaire",
+  "nl": "Moleculaire ontwerpworkflow"
+ },
+ "Molecular Design Workflow | MolKet": {
+  "fr": "Flux de conception moléculaire | MolKet",
+  "nl": "Moleculaire ontwerpworkflow | MolKet"
+ },
+ "Molecular design": {
+  "fr": "Conception moléculaire",
+  "nl": "Moleculair ontwerp"
  },
  "Neuromorphic-based computing": {
   "fr": "Calcul neuromorphique",
@@ -473,6 +545,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Mettre l'animation en pause",
   "nl": "Animatie pauzeren"
  },
+ "Perform a quick analysis": {
+  "fr": "Effectuer une analyse rapide",
+  "nl": "Voer een snelle analyse uit"
+ },
  "PhD Quantum Theoretical & Computational Chemistry": {
   "fr": "Doctorat en Chimie Quantique Théorique & Computationnelle",
   "nl": "PhD Kwantum Theoretische & Computationele Chemie"
@@ -496,6 +572,22 @@ window.MOLKET_TRANSLATIONS = {
  "Play animation": {
   "fr": "Lancer l'animation",
   "nl": "Animatie afspelen"
+ },
+ "Prepare data for the computing backends": {
+  "fr": "Préparer les données pour les plateformes de calcul",
+  "nl": "Bereid de gegevens voor de rekenbackends voor"
+ },
+ "Prepare the final presentation layers": {
+  "fr": "Préparer les couches finales de présentation",
+  "nl": "Bereid de definitieve presentatielagen voor"
+ },
+ "Prepare the presentation format": {
+  "fr": "Préparer le format de présentation",
+  "nl": "Bereid het presentatieformaat voor"
+ },
+ "Prepare the structure": {
+  "fr": "Préparer la structure",
+  "nl": "Bereid de structuur voor"
  },
  "Principal consultant with 30+ years experience in major management consulting firms": {
   "fr": "Consultant principal avec plus de 30 ans d'expérience dans de grandes firmes de conseil en management",
@@ -589,6 +681,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Demander une Démonstration",
   "nl": "Vraag een Demo aan"
  },
+ "Required output": {
+  "fr": "Sortie requise",
+  "nl": "Vereiste uitvoer"
+ },
  "Research": {
   "fr": "Recherche",
   "nl": "Onderzoek"
@@ -605,6 +701,10 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Ressources",
   "nl": "Bronnen"
  },
+ "Retrieve the structure": {
+  "fr": "Récupérer la structure",
+  "nl": "Haal de structuur op"
+ },
  "SQD use cases and quantum computing energy consumption — plenary lecture, Cairo University Spring School in Quantum Technologies, May 2026": {
   "fr": "SQD use cases and quantum computing energy consumption — conférence plénière, école de printemps en technologies quantiques de l'Université du Caire, mai 2026",
   "nl": "SQD use cases and quantum computing energy consumption — plenaire lezing, Spring School in Quantum Technologies van de Universiteit van Caïro, mei 2026"
@@ -620,6 +720,18 @@ window.MOLKET_TRANSLATIONS = {
  "Sample-based quantum diagonalization in practice — 4th CIT–IBM Qiskit Fall Fest 2026, November 2026": {
   "fr": "Sample-based quantum diagonalization in practice — 4e CIT–IBM Qiskit Fall Fest 2026, novembre 2026",
   "nl": "Sample-based quantum diagonalization in practice — 4e CIT–IBM Qiskit Fall Fest 2026, november 2026"
+ },
+ "Search the database": {
+  "fr": "Rechercher dans la base de données",
+  "nl": "Zoek in de database"
+ },
+ "See the full molecular design workflow": {
+  "fr": "Voir le flux complet de conception moléculaire",
+  "nl": "Bekijk de volledige moleculaire ontwerpworkflow"
+ },
+ "Send the data via APIs": {
+  "fr": "Envoyer les données via des API",
+  "nl": "Verstuur de gegevens via API's"
  },
  "Services": {
   "fr": "Services",
@@ -653,9 +765,17 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Intervenant, événement quantique en marge du World Summit AI (World AI Week) — Amsterdam, Pays-Bas, octobre 2026",
   "nl": "Spreker, quantum-side-event van World Summit AI (World AI Week) — Amsterdam, Nederland, oktober 2026"
  },
+ "Specify the type, basis set and output": {
+  "fr": "Spécifier le type, la base et la sortie",
+  "nl": "Specificeer het type, de basisset en de uitvoer"
+ },
  "Start Simulation": {
   "fr": "Démarrer la Simulation",
   "nl": "Start Simulatie"
+ },
+ "Start from a database": {
+  "fr": "Partir d'une base de données",
+  "nl": "Starten vanuit een database"
  },
  "State-to-state rovibrational transition rates for CO2 in the bend mode in collisions with He atoms, J. Chem. Phys., 159, 164310 (2023)": {
   "fr": "State-to-state rovibrational transition rates for CO2 in the bend mode in collisions with He atoms, J. Chem. Phys., 159, 164310 (2023)",
@@ -669,9 +789,17 @@ window.MOLKET_TRANSLATIONS = {
   "fr": "Ces services sont supportés par des plateformes de calcul hybrides HPC et quantiques basées sur le cloud, permettant le développement d'algorithmes avancés d'apprentissage automatique avec un pouvoir prédictif significatif.",
   "nl": "Ondersteund door cloudgebaseerde hybride HPC & kwantum computing platforms, wat de ontwikkeling van geavanceerde machine learning algoritmen met aanzienlijke voorspellende kracht mogelijk maakt."
  },
+ "Sync output data": {
+  "fr": "Synchronisation des données de sortie",
+  "nl": "Uitvoergegevens synchroniseren"
+ },
  "Talk": {
   "fr": "Conférence",
   "nl": "Lezing"
+ },
+ "Talk to us": {
+  "fr": "Contactez-nous",
+  "nl": "Neem contact op"
  },
  "Talks, panels and publications from the MolKet team": {
   "fr": "Conférences, tables rondes et publications de l'équipe MolKet",
@@ -696,6 +824,10 @@ window.MOLKET_TRANSLATIONS = {
  "Training, consultancy, and knowledge transfer": {
   "fr": "Formation, conseil et transfert de connaissances",
   "nl": "Training, consultancy en kennisoverdracht"
+ },
+ "Type of computations": {
+  "fr": "Type de calculs",
+  "nl": "Type berekeningen"
  },
  "Type your code in natural language, or choose from our library. Our AI-assistant will help you filling the code writing and suggest modules that you can use. Alternatively, you can design the simulation in a flow chart format.": {
   "fr": "Saisissez votre code en langage naturel ou choisissez-le dans notre bibliothèque. Notre assistant IA vous aidera à rédiger le code et suggérera les modules que vous pouvez utiliser. Alternativement, vous pouvez concevoir la simulation sous forme de diagramme de flux.",
@@ -728,6 +860,10 @@ window.MOLKET_TRANSLATIONS = {
  "View Full Profile": {
   "fr": "Voir le Profil Complet",
   "nl": "Bekijk Volledig Profiel"
+ },
+ "Want to see this pipeline on your own molecules?": {
+  "fr": "Vous voulez voir ce flux appliqué à vos propres molécules ?",
+  "nl": "Wilt u deze workflow op uw eigen moleculen zien?"
  },
  "We can help you by providing what you need from built-in libraries that help you in your execution.": {
   "fr": "Nous pouvons vous aider en vous fournissant les bibliothèques intégrées nécessaires à votre exécution.",

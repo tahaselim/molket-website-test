@@ -1,0 +1,63 @@
+/* Molecular design workflow page. Same palette as the home page: ket blue #3390dc on navy #0a1b33. */
+.wf { background: #0a1b33; color: #e8eef7; padding: 4.25rem 0 5rem; }
+
+.wf-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.4rem; }
+.wf-stage { position: relative; min-width: 0; background: #0e2444; border: 1px solid rgba(51, 144, 220, 0.28); border-top: 3px solid #3390dc; padding: 1.6rem 1.5rem 1.75rem; }
+
+/* Stage number drawn as a ket, like the logo and the home page steps */
+.wf-ket { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.9rem; font-weight: 700; line-height: 1; color: #fff; margin-bottom: 0.9rem; }
+.wf-ket::before { content: ""; width: 4px; height: 2.3rem; border-radius: 2px; background: #3390dc; }
+.wf-ket::after { content: ""; width: 0.68rem; height: 2.3rem; background: #3390dc; clip-path: polygon(0 0, 36% 0, 100% 50%, 36% 100%, 0 100%, 62% 50%); }
+
+.wf-stage h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.2; margin: 0 0 1.1rem; color: #fff; }
+.wf-stage h3 { font-size: 0.92rem; font-weight: 600; color: #8db9e4; margin: 0 0 0.4rem; }
+
+/* Steps sit as nodes on a vertical wire */
+.wf-track { list-style: none; margin: 0; padding: 0; }
+.wf-track li { position: relative; padding: 0.45rem 0 0.45rem 1.4rem; line-height: 1.45; font-weight: 500; }
+.wf-track li::before { content: ""; position: absolute; left: 0.3rem; top: 0.95rem; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #3390dc; }
+.wf-track li::after { content: ""; position: absolute; left: 0.52rem; top: 1.55rem; bottom: -0.5rem; width: 2px; background: rgba(51, 144, 220, 0.4); }
+.wf-track li:last-child::after { display: none; }
+.wf-note { display: block; font-weight: 400; font-size: 0.85rem; color: #b9cbdf; margin-top: 0.15rem; }
+
+/* Two tracks that merge into one step */
+.wf-split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+@media (max-width: 419px) { .wf-split { grid-template-columns: 1fr; } }
+.wf-merge { margin: 1.1rem 0 0; padding: 0.65rem 0.9rem; background: rgba(51, 144, 220, 0.16); border-left: 3px solid #3390dc; font-weight: 600; }
+
+/* Computing backends */
+.wf-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.8rem 0 0; padding-left: 1.4rem; }
+.wf-chips span { border: 1px solid #3390dc; color: #cfe6f8; padding: 0.3rem 0.85rem; border-radius: 999px; font-weight: 600; font-size: 0.9rem; letter-spacing: 0.02em; }
+
+/* Final bar and closing line */
+.wf-result { margin: 2.4rem 0 0; padding: 1rem 1.25rem; text-align: center; font-size: 1.15rem; font-weight: 700; color: #fff; background: #1b6fbc; }
+.wf-cta { margin: 2.5rem 0 0; text-align: center; color: #b9cbdf; }
+.wf-cta a { color: #7fc0f0; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.wf-cta a:hover { color: #fff; }
+
+/* Phones: one column, flow arrows point down between stages */
+@media (max-width: 719px) {
+  .wf-grid { gap: 2.5rem; }
+  .wf-stage:not(:first-child)::before { content: ""; position: absolute; top: -1.95rem; left: 50%; transform: translateX(-50%); width: 1.25rem; height: 1.45rem; background: #3390dc; clip-path: polygon(26% 0, 74% 0, 74% 52%, 100% 52%, 50% 100%, 0 52%, 26% 52%); }
+}
+
+/* Tablets: two columns, read by stage number */
+@media (min-width: 720px) { .wf-grid { grid-template-columns: 1fr 1fr; } }
+
+/* Desktops: the four stages in a row, arrows between them */
+@media (min-width: 1140px) {
+  .wf-grid { grid-template-columns: repeat(4, 1fr); gap: 2.6rem; }
+  .wf-stage:not(:first-child)::before { content: ""; position: absolute; left: -2.05rem; top: 1.75rem; width: 1.45rem; height: 1.25rem; background: #3390dc; clip-path: polygon(0 26%, 52% 26%, 52% 0, 100% 50%, 52% 100%, 52% 74%, 0 74%); }
+}
+
+/* One-time reveal, left to right */
+@media (prefers-reduced-motion: no-preference) {
+  .wf-stage, .wf-result, .wf-cta { opacity: 0; animation: wf-in 0.55s ease forwards; }
+  .wf-stage:nth-child(1) { animation-delay: 0.05s; }
+  .wf-stage:nth-child(2) { animation-delay: 0.22s; }
+  .wf-stage:nth-child(3) { animation-delay: 0.39s; }
+  .wf-stage:nth-child(4) { animation-delay: 0.56s; }
+  .wf-result { animation-delay: 0.75s; }
+  .wf-cta { animation-delay: 0.9s; }
+}
+@keyframes wf-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

@@ -8,7 +8,8 @@ No build step. What you see in this folder is exactly what goes online.
 | `index.html` | Home (Hero, Memberships, About, Services, Videos, How it works, Team, Contact) |
 | `projects.html` | Projects (Reference Projects, Research & Open Source) |
 | `news.html` | News & Events |
-| `usecases.html`, `pp.html`, `molecular-workflow.html` | Older standalone pages, unchanged |
+| `molecular-workflow.html` | The four-stage workflow diagram, rebuilt responsive (styles in `assets/workflow.css`), linked from How It Works |
+| `usecases.html`, `pp.html` | Older standalone pages, unchanged |
 
 ## Editing
 - **Text:** open the page in any editor and change the English text directly.
@@ -42,6 +43,7 @@ After switching, don't run `npm run deploy` in the old folder: it would put the 
 
 ## Home page look (December 2026)
 - `assets/home.css`: layout and styling of the home page only. Logo colours are defined at the top.
+- `assets/workflow.css`: styling of the molecular-workflow page (stages stack on phones, 2x2 on tablets, one row on desktops).
 - `assets/hero.js`: the live wave-packet simulation behind the headline (He scattering off CO2, simplified 2D model).
 - Memberships (QuIC, QED-C): section `id="memberships"` in `index.html`.
 - Font: Commissioner, self-hosted in `assets/` (SIL Open Font License).
