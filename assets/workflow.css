@@ -61,3 +61,8 @@
   .wf-cta { animation-delay: 0.9s; }
 }
 @keyframes wf-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Embedded on the home page (inside the About section) */
+.wf-embed { padding: 2.5rem 1.25rem 2.75rem; border-radius: 0.5rem; }
+@media (min-width: 720px) { .wf-embed { padding: 3rem 2.25rem 3.25rem; } }
+.wf-embed .wf-cta { margin-top: 2rem; }
